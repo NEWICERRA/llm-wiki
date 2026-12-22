@@ -684,3 +684,6 @@
 
 ## [2026-12-21] ingest | AI Trending Projects 汇总
 - 新建: raw/articles/ai-trending-2026-12-21.md, concepts/ai-trending-2026-12-21.md
+
+## [2026-12-22] ingest | AI Trending Projects 汇总
+- 新建: raw/articles/ai-trending-2026-12-22.md, concepts/ai-trending-2026-12-22.md
