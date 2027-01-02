@@ -717,3 +717,6 @@
 
 ## [2027-01-01] ingest | AI Trending Projects 汇总
 - 新建: raw/articles/ai-trending-2027-01-01.md, concepts/ai-trending-2027-01-01.md
+
+## [2027-01-02] ingest | AI Trending Projects 汇总
+- 新建: raw/articles/ai-trending-2027-01-02.md, concepts/ai-trending-2027-01-02.md
